@@ -63,6 +63,7 @@ main {
   border-radius: 20px;
   display: flex;
   flex-direction: column;
+  height: 500px;
 }
 
 .color {
@@ -75,7 +76,7 @@ main {
 
 .title {
   font-size: 50px;
-  margin-top: auto;
+  margin:auto;
   padding-left: 10px;
   color: var(--text-color);
   text-align: center;
@@ -86,6 +87,8 @@ main {
   line-height: 1.8;
   font-size: 19px;
   text-align: center;
+  width: 100%;
+  max-width: 700px;
 }
 
 .container {
@@ -152,6 +155,8 @@ img {
   height: 100%;
   border: 2px solid black;
   border-radius: 38px;
+  object-fit: cover;
+  max-width: 100%; /* add this */
 }
 
 .about-container img {
@@ -292,6 +297,7 @@ img {
   font-size: 40px;
   padding: 0 30%;
   z-index: 2;
+  justify-content: center;
 }
 
 #hover-1 {
@@ -393,16 +399,158 @@ footer {
 }
 
 @media (max-width: 1199px) {
-  /* below xl */
+  main {
+    padding-inline: 20px;
+  }
 }
+
 @media (max-width: 991px) {
-  /* below lg */
+  .about-container {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    
+  }
+
+  img {
+    width: 100%;
+    height: 350px;
+  }
+
+  .two,
+  .three {
+    width: 100%;
+  }
+
+  .socials {
+    padding: 0 10%;
+    gap: 40px;
+  }
 }
+
 @media (max-width: 767px) {
-  /* below md */
+  .nav-links {
+    width: 90vw;
+    padding: 10px 16px;
+  }
+
+  .nav-link {
+    font-size: 0.85rem;
+  }
+
+  #hero {
+    height: auto;
+    padding: 40px 16px;
+  }
+
+  .color {
+    font-size: 36px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .one {
+    font-size: 16px;
+    padding-inline: 10px;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .center {
+    font-size: 32px;
+  }
+
+  #about {
+    margin-top: 100px;
+    margin-bottom: 60px;
+  }
+
+  .skill {
+    font-size: 32px;
+  }
+
+  .contain {
+    height: auto;
+    width: 95%;
+    gap: 16px;
+    padding: 20px;
+  }
+
+  .tools {
+    width: 100%;
+  }
+
+  .contact-box {
+    height: auto;
+    padding: 30px 16px;
+    margin-bottom: 80px;
+  }
+
+  .touch {
+    font-size: 28px;
+  }
+
+  .directly {
+    font-size: 20px;
+  }
+
+  .ready {
+    font-size: 1.1rem;
+    line-height: 32px;
+  }
+
+  .socials {
+    padding: 0 5%;
+    gap: 24px;
+    font-size: 28px;
+    justify-content: center;
+  }
+
+  .soon,
+  .project {
+    font-size: 2rem;
+  }
+
+  .exploring {
+    font-size: 1.4rem;
+    margin: 20px;
+    padding: 20px;
+  }
 }
+
 @media (max-width: 575px) {
   .color {
-    font-size: 20px;
+    font-size: 28px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .btn,
+  .in-touch {
+    font-size: 16px;
+    padding: 12px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .more-about {
+    width: 95%;
+    font-size: 17px;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .socials {
+    gap: 16px;
+    font-size: 24px;
   }
 }
